@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCG Talent Hub</title>
+  <style>
+    body { margin: 0; font-family: 'Arial', sans-serif; background: #fff; color: #333; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; border-bottom: 1px solid #eee; }
+    nav a { margin-left: 1.5rem; text-decoration: none; color: #333; font-weight: 500; }
+    nav a:hover { color: #0066cc; }
+    .hero { text-align: center; padding: 6rem 2rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.2rem; color: #555; margin-bottom: 2rem; }
+    .btn { background: #0066cc; color: #fff; padding: 1rem 2rem; border-radius: 50px; text-decoration: none; font-weight: bold; }
+    .btn:hover { background: #004d99; }
+    section { padding: 4rem 2rem; max-width: 900px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 2rem; color: #0066cc; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 0.5rem 0; text-align: center; }
+    footer { background: #f8f8f8; padding: 2rem; text-align: center; color: #666; }
+    .lang-switch { position: absolute; top: 20px; right: 20px; }
+    @media (max-width: 700px) {
+      nav { display: none; }
+      .hero h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>PCG Talent Hub</strong></div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#empresas">Empresas</a>
+      <a href="#particulares">Particulares</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="lang-switch">
+      <button onclick="switchLang('es')">ES</button> |
+      <button onclick="switchLang('en')">EN</button>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h1 data-es="Formación de calidad para empresas y particulares"
+        data-en="Quality training for companies and individuals">
+        Formación de calidad para empresas y particulares
+    </h1>
+    <p data-es="Gestión completa de formación bonificada con FUNDAE"
+       data-en="Comprehensive management of subsidized training with FUNDAE">
+       Gestión completa de formación bonificada con FUNDAE
+    </p>
+    <a href="mailto:info@pcgtalenthub.com?subject=Solicitud%20de%20información"
+       class="btn" data-es="Solicitar información" data-en="Request information">
+       Solicitar información
+    </a>
+  </section>
+
+  <section id="empresas">
+    <h2 data-es="Formación para Empresas" data-en="Corporate Training">Formación para Empresas</h2>
+    <p data-es="Nos encargamos de todo el proceso con FUNDAE para que tu empresa aproveche al 100% las bonificaciones en formación."
+       data-en="We handle the entire FUNDAE process so your company benefits 100% from subsidized training.">
+       Nos encargamos de todo el proceso con FUNDAE para que tu empresa aproveche al 100% las bonificaciones en formación.
+    </p>
+    <h3 data-es="Empresas que confían en nosotros" data-en="Companies that trust us">Empresas que confían en nosotros</h3>
+    <ul>
+      <li>Mestrelab SL</li>
+      <li>Camiño da Vieira</li>
+      <li>Farmacia Alicia González</li>
+      <li>Quintana Souvenirs</li>
+      <li>Datalife</li>
+    </ul>
+  </section>
+
+  <section id="particulares">
+    <h2 data-es="Formación para Particulares" data-en="Training for Individuals">Formación para Particulares</h2>
+    <p data-es="Cursos de inglés adaptados a tus objetivos personales y profesionales, con profesores especializados."
+       data-en="English courses tailored to your personal and professional goals, taught by expert instructors.">
+       Cursos de inglés adaptados a tus objetivos personales y profesionales, con profesores especializados.
+    </p>
+  </section>
+
+  <section id="contacto">
+    <h2 data-es="Contacto" data-en="Contact">Contacto</h2>
+    <p>Email: <a href="mailto:info@pcgtalenthub.com">info@pcgtalenthub.com</a></p>
+    <p>Email: <a href="mailto:patriciacortizogay@gmail.com">patriciacortizogay@gmail.com</a></p>
+    <a href="mailto:info@pcgtalenthub.com?subject=Solicitud%20de%20información" class="btn"
+       data-es="Enviar solicitud" data-en="Send request">Enviar solicitud</a>
+  </section>
+
+  <footer>
+    <p>© 2025 PCG Talent Hub — Todos los derechos reservados</p>
+    <p>
+      <a href="#">LinkedIn</a> | <a href="#">Instagram</a>
+    </p>
+  </footer>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll("[data-es]").forEach(el => {
+        el.innerText = el.getAttribute("data-" + lang);
+      });
+    }
+  </script>
+</body>
+</html>
